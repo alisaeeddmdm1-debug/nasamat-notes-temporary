@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f2e9"><meta name="description" content="دفتر محلي لتسجيل النوتات العطرية لمجموعة نسمات الشرق. بياناتك في متصفحك فقط.">
+<title>نسمات الشرق | تسجيل النوتات العطرية</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="./style.css">
+<script src="./core.js" defer></script><script src="./app.js" defer></script>
+</head>
+<body>
+<header><div class="brand">نسمات الشرق <span>NASAMAT AL SHARQ</span></div><div class="edition">دفتر النوتات العطرية</div></header>
+<div class="workspace">
+<aside aria-label="قائمة العطور"><div class="aside-heading"><h1>تسجيل النوتات<br>العطرية</h1><p>عطرًا بعد عطر، وثّق كل مرحلة.</p></div>
+<div class="progress-line"><strong id="progress">0 / 20 مكتمل</strong><span id="remaining">20 متبقٍ</span></div><progress id="progress-bar" value="0" max="20" aria-label="العطور المكتملة"></progress>
+<label class="field-label" for="perfume-search">ابحث عن عطر</label><input id="perfume-search" type="search" placeholder="اسم العطر بالعربية أو الإنجليزية" autocomplete="off">
+<nav id="perfume-list" aria-label="العطور العشرون"></nav><p id="list-empty" hidden>لا توجد عطور مطابقة.</p>
+</aside>
+<main id="main"><div class="save-strip"><span id="position"></span><span id="storage-status" role="status"></span></div>
+<p class="eyebrow">المجموعة / سجل العطر</p><h2 id="perfume-title" tabindex="-1"></h2>
+<p class="intro">اختر النوتات المعروفة لكل مرحلة. لا توجد اختيارات افتراضية، ولا نستنتج مكونات العطر من اسمه.</p>
+<p class="hint">يكتمل العطر عند مراجعة المراحل الثلاث: اختيار نوتة واحدة على الأقل، أو تأكيد «لا توجد نوتات لهذه المرحلة». يمكنك التعديل في أي وقت.</p>
+<div id="stages"></div>
+<div class="navigation"><button id="prev" type="button">→ العطر السابق</button><button id="next" type="button">العطر التالي ←</button></div>
+<section class="exports" aria-labelledby="export-heading"><p class="eyebrow">الحفظ والمشاركة</p><h2 id="export-heading">نتائج المجموعة كاملة</h2><p>تتضمن النتائج جميع العطور العشرين بالترتيب الأصلي، حتى المراحل غير المكتملة.</p>
+<div class="actions"><button id="whatsapp" class="primary" type="button">فتح في واتساب</button><button id="copy" type="button">نسخ النتائج</button><button id="download-text" type="button">تنزيل TXT</button><button id="share-text" type="button">مشاركة ملف TXT</button><button id="backup" type="button">نسخة احتياطية JSON</button><label class="file-button" for="restore">استعادة JSON<input id="restore" type="file" accept=".json,application/json"></label></div>
+<p id="feedback" role="status" aria-live="polite"></p>
+<details id="text-details"><summary>عرض النص الكامل / نسخ يدوي</summary><label for="export-text">النتائج الجاهزة للمشاركة</label><textarea id="export-text" rows="10" readonly></textarea></details>
+<p class="privacy">بياناتك محفوظة في هذا المتصفح فقط، على هذا الجهاز وهذا الرابط؛ لا تُرسل إلى خادم ولا تتزامن بين الأجهزة. قد تُحذف عند مسح بيانات المتصفح أو إغلاق التصفح الخاص، وقد يُمنع الحفظ فيه. احتفظ بنسخة JSON منتظمة. فتح واتساب يعرض مسودة فقط ولا يرسل رسالة تلقائيًا.</p>
+</section>
+<footer>نسمات الشرق · دفتر مستقل لتوثيق النوتات</footer>
+</main></div>
+<noscript>فعّل JavaScript لاستخدام دفتر النوتات. لا تُرسل بياناتك إلى خادم.</noscript>
+</body></html>
